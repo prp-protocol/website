@@ -47,6 +47,9 @@ for directory in sorted((ROOT/'videos').iterdir()):
         # Replace only our own generated fragments on subsequent runs.
         s=re.sub(r'<!-- Video metadata -->.*?<!-- End video metadata -->\n?', '',s,flags=re.S)
         meta={'og:type':'website','og:site_name':'PRP','og:title':title,'og:description':summary,'og:url':url,'og:locale':'pt_BR' if pt else 'en_US','og:image':image,'og:image:secure_url':image,'og:image:type':'image/jpeg','og:image:width':'960','og:image:height':'540','og:image:alt':title+' — PRP'}
+        if 'posterWidth' in data:
+            meta['og:image:width'] = str(data['posterWidth'])
+            meta['og:image:height'] = str(data['posterHeight'])
         metadata='<!-- Video metadata -->\n'+f'<link rel="canonical" href="{url}">\n'
         metadata+='\n'.join(f'<meta property="{key}" content="{html.escape(value,quote=True)}">' for key,value in meta.items())+'\n<!-- End video metadata -->\n'
         s=resources(s,'../../')

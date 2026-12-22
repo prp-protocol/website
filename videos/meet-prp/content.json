@@ -1,22 +1,22 @@
 {
   "id": "V007",
-  "revision": "publication-v1",
+  "revision": "site-v3",
   "maturity": "M3",
-  "movieSHA256": "68979ab668a57cbf47b8fff422ab4c5d691a9069686b08998b8f606f2d6f2910",
-  "movieBytes": 2989059,
-  "durationSeconds": 61.583333,
-  "textRevision": "catalog-text-v1",
+  "movieSHA256": "4ebc417e61a01ec01929d362bc8d5a73613e94d31d4673ae13956da0e680180e",
+  "movieBytes": 12557765,
+  "durationSeconds": 61.6,
+  "textRevision": "site-v3",
   "title": {
     "en": "Meet PRP",
     "pt-BR": "Conheça o PRP"
   },
-  "movieURL": "https://prp-protocol.org/assets/videos/meet-prp-publication-v1-captioned.mp4",
+  "movieURL": "https://prp-protocol.org/assets/videos/meet-prp-site-v3-en.mp4",
   "audioLanguage": "en",
   "languages": [
     "en",
     "pt-BR"
   ],
-  "textPreparedAt": "2026-10-04",
+  "textPreparedAt": "2026-12-22",
   "credits": "PRP Editorial — AI-assisted illustrations and animation; synthetic narration.",
   "summary": {
     "en": "A short introduction to communication built around participants and relationships: identity independent of connectivity providers and household devices without mandatory manufacturer accounts.",
@@ -29,181 +29,365 @@
   "chapters": [
     {
       "start": 0,
+      "end": 6.2,
       "title": {
         "en": "An account between two people",
         "pt-BR": "Uma conta entre duas pessoas"
       },
       "visual": {
-        "en": "Two women look at their phones in a split-screen composition: one has short curly brown hair and a teal shirt, the other grey hair and a light cardigan. Between them, a card marked “Account required” shows a lock. The younger woman appears thoughtful.",
-        "pt-BR": "Duas mulheres olham seus celulares numa composição dividida: uma tem cabelo castanho curto e encaracolado e camisa verde-azulada; a outra tem cabelo grisalho e cardigã claro. Entre elas, um cartão com cadeado diz “Conta obrigatória”. A mulher mais jovem parece pensativa."
+        "en": "Two women in different homes look at their phones. A locked card between them reads “Account required.”",
+        "pt-BR": "Duas mulheres em casas diferentes olham para seus celulares. Entre elas surge um cartão com um cadeado e o aviso “Conta obrigatória”."
       },
-      "end": 6.67,
       "narration": {
         "en": "Why should talking to someone depend on both of you having an account with the same company?",
         "pt-BR": "Por que conversar com alguém deveria depender de vocês dois terem uma conta na mesma empresa?"
+      },
+      "timeSeconds": {
+        "en": [
+          0,
+          6.2
+        ],
+        "pt-BR": [
+          0,
+          6.6
+        ]
       }
     },
     {
-      "start": 6.67,
+      "start": 6.2,
+      "end": 20.8,
       "title": {
         "en": "Participants and relationships",
         "pt-BR": "Participantes e relacionamentos"
       },
       "visual": {
-        "en": "The account barrier gives way to a dotted connection between the phones and a check mark. The women smile. Small facial movements accompany the same domestic setting.",
-        "pt-BR": "A barreira da conta dá lugar a uma conexão pontilhada entre os celulares e uma marca de confirmação. As mulheres sorriem. Pequenos movimentos faciais acompanham o mesmo ambiente doméstico."
+        "en": "The PRP logo appears. A check mark and a dotted line connect the two women. In a chat on the phone, they agree to meet for coffee at four.",
+        "pt-BR": "Surge o logotipo do PRP. Um sinal de confirmação e uma linha pontilhada ligam as duas mulheres. Na tela do celular, elas combinam um café às quatro."
       },
-      "end": 21.33,
       "narration": {
         "en": "Meet PRP: the Participant Relationship Protocol. A shared set of rules for communication, built around participants and their relationships. Not accounts granted by a central platform.",
         "pt-BR": "Conheça o PRP: Participant Relationship Protocol. Um conjunto compartilhado de regras para comunicação, construído em torno de participantes e de seus relacionamentos. Não de contas concedidas por uma plataforma central."
+      },
+      "timeSeconds": {
+        "en": [
+          6.2,
+          20.8
+        ],
+        "pt-BR": [
+          6.6,
+          24.6
+        ]
       }
     },
     {
-      "start": 21.33,
+      "start": 20.8,
+      "end": 36,
       "title": {
-        "en": "Choosing a connection",
-        "pt-BR": "Escolher uma conexão"
+        "en": "One conversation across two providers",
+        "pt-BR": "Uma conversa por dois provedores"
       },
       "visual": {
-        "en": "A close-up shows the younger woman's phone. Her contact's portrait stays at the top while two connectivity choices, distinguished by blue and amber symbols, appear below. The illustration separates the person being contacted from the provider selection.",
-        "pt-BR": "Um close mostra o celular da mulher mais jovem. O retrato de sua interlocutora permanece no alto enquanto duas opções de conectividade, diferenciadas por símbolos azul e âmbar, aparecem abaixo. A ilustração separa a pessoa contatada da escolha do provedor."
+        "en": "The same two portraits stay in place around a cup of coffee. Blue and orange paths carry packets at the same time. PRP can use both providers automatically while the conversation continues.",
+        "pt-BR": "Os retratos das duas mulheres aparecem ao redor de uma xícara de café. Os caminhos azul e laranja transportam pacotes ao mesmo tempo. O PRP pode usar os dois provedores automaticamente enquanto a conversa continua."
       },
-      "end": 36.46,
       "narration": {
         "en": "Your identity is separate from the network carrying your messages. You can change connectivity providers without rebuilding your relationships. The provider carries the connection; it does not define who you are.",
         "pt-BR": "Sua identidade é independente da rede que transporta suas mensagens. Você pode mudar de provedor de conectividade sem reconstruir seus relacionamentos. O provedor transporta a conexão; ele não define quem você é."
+      },
+      "timeSeconds": {
+        "en": [
+          20.8,
+          36
+        ],
+        "pt-BR": [
+          24.6,
+          42.2
+        ]
       }
     },
     {
-      "start": 36.46,
+      "start": 36,
+      "end": 48.2,
       "title": {
         "en": "A compatible home device",
         "pt-BR": "Um dispositivo doméstico compatível"
       },
       "visual": {
-        "en": "Beside a plant and a small white device, the woman touches her phone. A locked cloud labeled “Manufacturer account” represents a dependency; a later view instead shows a dotted direct relationship and a leaf with a chart on the phone.",
-        "pt-BR": "Ao lado de uma planta e de um pequeno dispositivo branco, a mulher toca o celular. Uma nuvem com cadeado, identificada como “Conta do fabricante”, representa uma dependência; a imagem seguinte mostra uma relação pontilhada direta e uma folha com um gráfico na tela."
+        "en": "A sensor lights up next to a plant. A locked cloud asking for a manufacturer account disappears. A dotted path connects the phone and the device, and a graph appears on the screen.",
+        "pt-BR": "Um sensor acende ao lado de uma planta. Desaparece uma nuvem com cadeado que exigia uma conta do fabricante. Uma linha pontilhada liga o celular ao dispositivo e um gráfico aparece na tela."
       },
-      "end": 48.125,
       "narration": {
         "en": "The same idea reaches your home. A compatible device can communicate with you without requiring a manufacturer's account or cloud service in between.",
         "pt-BR": "A mesma ideia chega à sua casa. Um dispositivo compatível pode se comunicar com você sem exigir uma conta do fabricante ou um serviço de nuvem no meio do caminho."
+      },
+      "timeSeconds": {
+        "en": [
+          36,
+          48.2
+        ],
+        "pt-BR": [
+          42.2,
+          55.4
+        ]
       }
     },
     {
-      "start": 48.125,
+      "start": 48.2,
+      "end": 61.6,
       "title": {
         "en": "Closing",
         "pt-BR": "Encerramento"
       },
       "visual": {
-        "en": "A cream card displays the official PRP logo, the title “Meet PRP” and prp-protocol.org while the narrator delivers the closing lines.",
-        "pt-BR": "Um cartão creme exibe o logotipo oficial PRP, o título “Meet PRP” e prp-protocol.org enquanto o narrador conclui."
+        "en": "The two women smile at their phones as a heart appears between them. The film closes with the PRP logo, “Meet PRP” and prp-protocol.org.",
+        "pt-BR": "As duas mulheres sorriem enquanto olham para os celulares. Surge um coração entre elas. O filme termina com o logotipo do PRP, o título “Meet PRP” e prp-protocol.org."
       },
-      "end": 61.583333,
       "narration": {
         "en": "Not another platform to join. A foundation for more autonomous, private communication. PRP. Your relationships, beyond any single platform.",
         "pt-BR": "Não é mais uma plataforma para aderir. É uma base para uma comunicação mais autônoma e privada. PRP. Seus relacionamentos, além de qualquer plataforma."
+      },
+      "timeSeconds": {
+        "en": [
+          48.2,
+          61.6
+        ],
+        "pt-BR": [
+          55.4,
+          69
+        ]
       }
     }
   ],
-  "subtitleCues": [
-    {
-      "start": 1.0,
-      "end": 4.41,
-      "en": "Why should talking to someone depend on both of you having an account",
-      "pt-BR": "Por que conversar com alguém deveria depender de vocês dois terem uma conta"
+  "posterURL": "https://prp-protocol.org/videos/meet-prp/share.jpg",
+  "posterWidth": 1280,
+  "posterHeight": 720,
+  "movies": {
+    "en": {
+      "movieURL": "https://prp-protocol.org/assets/videos/meet-prp-site-v3-en.mp4",
+      "audioLanguage": "en",
+      "durationSeconds": 61.6,
+      "movieBytes": 12557765,
+      "movieSHA256": "4ebc417e61a01ec01929d362bc8d5a73613e94d31d4673ae13956da0e680180e",
+      "frames": 1848,
+      "subtitleURL": "https://prp-protocol.org/videos/meet-prp/captions.en.vtt",
+      "subtitleCues": [
+        {
+          "start": 0.8,
+          "end": 2.97,
+          "text": "Why should talking to someone depend on"
+        },
+        {
+          "start": 2.97,
+          "end": 5.04,
+          "text": "both of you having an account\nwith the same company?"
+        },
+        {
+          "start": 6.88,
+          "end": 10.28,
+          "text": "Meet PRP: the Participant\nRelationship Protocol."
+        },
+        {
+          "start": 10.28,
+          "end": 12.6,
+          "text": "A shared set of rules\nfor communication,"
+        },
+        {
+          "start": 12.6,
+          "end": 15.4,
+          "text": "built around participants\nand their relationships."
+        },
+        {
+          "start": 15.4,
+          "end": 17.93,
+          "text": "Not accounts granted\nby a central platform."
+        },
+        {
+          "start": 21.4,
+          "end": 25.52,
+          "text": "Your identity is separate from\nthe network carrying your messages."
+        },
+        {
+          "start": 25.52,
+          "end": 27.78,
+          "text": "You can change connectivity providers"
+        },
+        {
+          "start": 27.78,
+          "end": 30.01,
+          "text": "without rebuilding your relationships."
+        },
+        {
+          "start": 30.01,
+          "end": 32.46,
+          "text": "The provider carries the connection;"
+        },
+        {
+          "start": 32.46,
+          "end": 34.3,
+          "text": "it does not define who you are."
+        },
+        {
+          "start": 36.8,
+          "end": 38.93,
+          "text": "The same idea reaches your home."
+        },
+        {
+          "start": 38.93,
+          "end": 41.31,
+          "text": "A compatible device can\ncommunicate with you"
+        },
+        {
+          "start": 41.31,
+          "end": 43.5,
+          "text": "without requiring\na manufacturer's account"
+        },
+        {
+          "start": 43.5,
+          "end": 45.2,
+          "text": "or cloud service in between."
+        },
+        {
+          "start": 48.78,
+          "end": 50.74,
+          "text": "Not another platform to join."
+        },
+        {
+          "start": 50.74,
+          "end": 54.17,
+          "text": "A foundation for more autonomous,\nprivate communication."
+        },
+        {
+          "start": 54.17,
+          "end": 55.68,
+          "text": "PRP."
+        },
+        {
+          "start": 55.68,
+          "end": 58.48,
+          "text": "Your relationships, beyond\nany single platform."
+        }
+      ]
     },
-    {
-      "start": 4.41,
-      "end": 5.46,
-      "en": "with the same company?",
-      "pt-BR": "na mesma empresa?"
-    },
-    {
-      "start": 7.02,
-      "end": 10.04,
-      "en": "Meet PRP: the Participant Relationship Protocol.",
-      "pt-BR": "Conheça o PRP: Participant Relationship Protocol."
-    },
-    {
-      "start": 10.04,
-      "end": 15.58,
-      "en": "A shared set of rules for communication, built around participants and",
-      "pt-BR": "Um conjunto compartilhado de regras para comunicação, construído em torno de participantes"
-    },
-    {
-      "start": 15.58,
-      "end": 16.59,
-      "en": "their relationships.",
-      "pt-BR": "e de seus relacionamentos."
-    },
-    {
-      "start": 16.59,
-      "end": 20.11,
-      "en": "Not accounts granted by a central platform.",
-      "pt-BR": "Não de contas concedidas por uma plataforma central."
-    },
-    {
-      "start": 21.68,
-      "end": 26.05,
-      "en": "Your identity is separate from the network carrying your messages.",
-      "pt-BR": "Sua identidade é independente da rede que transporta suas mensagens."
-    },
-    {
-      "start": 26.05,
-      "end": 29.98,
-      "en": "You can change connectivity providers without rebuilding your relationships.",
-      "pt-BR": "Você pode mudar de provedor de conectividade sem reconstruir seus relacionamentos."
-    },
-    {
-      "start": 29.98,
-      "end": 35.22,
-      "en": "The provider carries the connection; it does not define who you are.",
-      "pt-BR": "O provedor transporta a conexão; ele não define quem você é."
-    },
-    {
-      "start": 36.81,
-      "end": 39.44,
-      "en": "The same idea reaches your home.",
-      "pt-BR": "A mesma ideia chega à sua casa."
-    },
-    {
-      "start": 39.44,
-      "end": 43.83,
-      "en": "A compatible device can communicate with you without requiring a",
-      "pt-BR": "Um dispositivo compatível pode se comunicar com você sem exigir"
-    },
-    {
-      "start": 43.83,
-      "end": 46.91,
-      "en": "manufacturer's account or cloud service in between.",
-      "pt-BR": "uma conta do fabricante ou um serviço de nuvem no meio do caminho."
-    },
-    {
-      "start": 48.48,
-      "end": 51.4,
-      "en": "Not another platform to join.",
-      "pt-BR": "Não é mais uma plataforma para aderir."
-    },
-    {
-      "start": 51.4,
-      "end": 55.49,
-      "en": "A foundation for more autonomous, private communication.",
-      "pt-BR": "É uma base para uma comunicação mais autônoma e privada."
-    },
-    {
-      "start": 55.49,
-      "end": 56.07,
-      "en": "PRP.",
-      "pt-BR": "PRP."
-    },
-    {
-      "start": 56.07,
-      "end": 59.58,
-      "en": "Your relationships, beyond any single platform.",
-      "pt-BR": "Seus relacionamentos, além de qualquer plataforma."
+    "pt-BR": {
+      "movieURL": "https://prp-protocol.org/assets/videos/meet-prp-site-v3-pt-BR.mp4",
+      "audioLanguage": "pt-BR",
+      "durationSeconds": 69,
+      "movieBytes": 14402619,
+      "movieSHA256": "f4c0e9775af652ed78a6663dab095966028e08cba7775eb48e06f27f09db050e",
+      "frames": 2070,
+      "subtitleURL": "https://prp-protocol.org/videos/meet-prp/subtitles.pt-BR.vtt",
+      "subtitleCues": [
+        {
+          "start": 0.67,
+          "end": 3.15,
+          "text": "Por que conversar com\nalguém deveria depender"
+        },
+        {
+          "start": 3.15,
+          "end": 6.17,
+          "text": "de vocês dois terem uma\nconta na mesma empresa?"
+        },
+        {
+          "start": 7.1,
+          "end": 9.22,
+          "text": "Conheça o PRP:"
+        },
+        {
+          "start": 9.22,
+          "end": 11.9,
+          "text": "Participant Relationship Protocol."
+        },
+        {
+          "start": 11.9,
+          "end": 15.75,
+          "text": "Um conjunto compartilhado\nde regras para comunicação,"
+        },
+        {
+          "start": 15.75,
+          "end": 18.32,
+          "text": "construído em torno de participantes"
+        },
+        {
+          "start": 18.32,
+          "end": 20.23,
+          "text": "e de seus relacionamentos."
+        },
+        {
+          "start": 20.23,
+          "end": 24,
+          "text": "Não de contas concedidas\npor uma plataforma central."
+        },
+        {
+          "start": 25.15,
+          "end": 27.65,
+          "text": "Sua identidade é independente da rede"
+        },
+        {
+          "start": 27.65,
+          "end": 30.79,
+          "text": "que transporta suas mensagens."
+        },
+        {
+          "start": 30.79,
+          "end": 34.06,
+          "text": "Você pode mudar de provedor\nde conectividade"
+        },
+        {
+          "start": 34.06,
+          "end": 36.95,
+          "text": "sem reconstruir seus relacionamentos."
+        },
+        {
+          "start": 36.95,
+          "end": 39.55,
+          "text": "O provedor transporta a conexão;"
+        },
+        {
+          "start": 39.55,
+          "end": 41.68,
+          "text": "ele não define quem você é."
+        },
+        {
+          "start": 42.73,
+          "end": 45.53,
+          "text": "A mesma ideia chega à sua casa."
+        },
+        {
+          "start": 45.53,
+          "end": 49.26,
+          "text": "Um dispositivo compatível\npode se comunicar com você"
+        },
+        {
+          "start": 49.26,
+          "end": 51.84,
+          "text": "sem exigir uma conta do fabricante"
+        },
+        {
+          "start": 51.84,
+          "end": 54.53,
+          "text": "ou um serviço de nuvem\nno meio do caminho."
+        },
+        {
+          "start": 56,
+          "end": 58.7,
+          "text": "Não é mais uma plataforma para aderir."
+        },
+        {
+          "start": 58.7,
+          "end": 62.56,
+          "text": "É uma base para uma comunicação\nmais autônoma e privada."
+        },
+        {
+          "start": 62.56,
+          "end": 63.82,
+          "text": "PRP."
+        },
+        {
+          "start": 63.82,
+          "end": 67.52,
+          "text": "Seus relacionamentos, além\nde qualquer plataforma."
+        }
+      ]
     }
-  ]
+  }
 }
